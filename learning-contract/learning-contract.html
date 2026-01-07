@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Contract - Trixie Maranan</title>
+    <style>
+        :root {
+            --primary-color: #1a3a5f; 
+            --accent-color: #3498db;
+            --text-color: #2c3e50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #f0f2f5; 
+        }
+
+        .main-wrapper {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+            background-color: white; 
+            
+            background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), 
+                        url('cropped-UC-Logo.png') no-repeat center center;
+            background-size: cover;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 20px;
+        }
+
+        td {
+            background: rgba(255, 255, 255, 0.7); 
+            padding: 30px;
+            vertical-align: top;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        p {
+            font-size: 0.95rem;
+            margin: 10px 0;
+        }
+
+        .signature-area {
+            margin-top: 50px;
+            text-align: left;
+        }
+
+        .signature-image {
+            display: block;
+            max-width: 300px;
+            height: auto;
+            margin-bottom: -30px;
+            margin-left:-50px;
+        }
+
+        .signature-line {
+            width: 200px;
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 8px;
+        }
+
+        .signer-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            padding-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            table, tr, td { display: block; width: 100%; }
+            td { margin-bottom: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header>
+            <h1>Learning Contract</h1>
+        </header>
+
+        <table>
+            <tr>
+                <td>
+                    <h2>Expectations</h2>
+                    <p>• Reach standard teaching quality.</p>
+                    <p>• Build positive relationships with peers.</p>
+                    <p>• Maintain a positive learning environment.</p>
+                    <p>• Support for future professional endeavors.</p>
+                </td>
+                <td>
+                    <h2>Motivations</h2>
+                    <p>• Achieving personal goals and objectives.</p>
+                    <p>• Family values and expectations.</p>
+                    <p>• Dreaming of a comfortable future.</p>
+                    <p>• Support from friends.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <h2>Contributions</h2>
+                    <p>• Active participation in various activities.</p>
+                    <p>• Consistency in submitting activities on time.</p>
+                    <p>• Maintaining punctuality and attendance.</p>
+                    <p>• Proper and professional communication.</p>
+                </td>
+                <td>
+                    <h2>Hindrances</h2>
+                    <p>• Schedule conflicts with work and academics.</p>
+                    <p>• Connectivity issues and power interruptions.</p>
+                    <p>• Transportation and traffic delays.</p>
+                    <p>• Overcoming procrastination.</p>
+                </td>
+            </tr>
+        </table>
+
+        <div class="signature-area">
+            <img src="signature.png" alt="Signature" class="signature-image">
+            <div class="signature-line"></div>
+            <p class="signer-name">Trixie Maranan</p>
+        </div>
+
+        <footer>
+            <p>University of the Cordilleras | College of Information and Technology</p>
+            <p>Created by Trixie Maranan</p>
+        </footer>
+    </div>
+
+</body>
+</html>
